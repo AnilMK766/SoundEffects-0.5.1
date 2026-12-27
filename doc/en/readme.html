@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Sound Effects help</title></head><body>
+<h1>Sound Effects for NVDA</h1>
+<p>Sound Effects plays short sounds while you use your computer. NVDA speaks and works as before.</p>
+<ul>
+<li>Author: Anil Patel</li>
+<li>Version: 0.5.1</li>
+<li>Works with: NVDA 2023.1 to 2026.2</li>
+<li>License: GPL v2</li>
+</ul>
+<h2>Install</h2>
+<ol>
+<li>Start NVDA.</li>
+<li>Press Enter on the add-on file.</li>
+<li>Choose to install it.</li>
+<li>Restart NVDA.</li>
+</ol>
+<h2>Where to find the settings</h2>
+<p>Open the NVDA menu. Choose Preferences, then Settings, then Sound Effects. After you make changes, choose OK.</p>
+<h2>What each option does</h2>
+<ul>
+<li><strong>Enable sound effects:</strong> turns all sounds on or off.</li>
+<li><strong>Play custom start and exit sounds for NVDA:</strong> turns the start and exit sounds on or off.</li>
+<li><strong>Select sound theme:</strong> chooses a set of sounds.</li>
+<li><strong>Sounds to play:</strong> a list of all sounds. Press Space to check or uncheck a sound. Checked sounds play. Unchecked sounds are silent. Choose OK to save.</li>
+<li><strong>Volume:</strong> makes the sounds louder or softer.</li>
+<li><strong>Create new theme:</strong> makes your own set of sounds.</li>
+<li><strong>Edit theme:</strong> changes your own theme.</li>
+<li><strong>Export theme:</strong> saves a theme as a zip file.</li>
+<li><strong>Import theme from zip:</strong> adds a theme from a zip file.</li>
+<li><strong>Share add-on with all themes:</strong> saves the add-on and your themes in one file.</li>
+<li><strong>Help:</strong> opens this guide.</li>
+</ul>
+<h2>Built-in themes</h2>
+<ul>
+<li><strong>Default 1:</strong> bright, glass-like sounds.</li>
+<li><strong>Default 2:</strong> warm, wood-like sounds.</li>
+<li><strong>Default 3:</strong> old computer beeps.</li>
+<li><strong>Default 4:</strong> water drop sounds.</li>
+<li><strong>Default 5:</strong> computer keyboard typing sounds, with simple beeps for other actions.</li>
+</ul>
+<p>You cannot edit built-in themes.</p>
+<h2>When do you hear a sound?</h2>
+<ul>
+<li><strong>Typing:</strong> letters, numbers, symbols, symbols typed with Shift, Space, Enter, Backspace, Delete and Escape.</li>
+<li><strong>Moving:</strong> Tab, arrow keys, Home, End, Page up and Page down.</li>
+<li><strong>Other keys:</strong> Function keys, Windows key and Applications key.</li>
+<li><strong>Shortcuts:</strong> copy, cut, paste, undo, redo, save, select all, find and other shortcuts.</li>
+<li><strong>Controls:</strong> button, list, edit box, check box, link, menu, combo box, heading, radio button, tab control, tree view, table and slider.</li>
+<li><strong>Windows:</strong> new window, small dialog, large dialog, progress bar and alert.</li>
+<li><strong>Mouse:</strong> left button click.</li>
+<li><strong>NVDA:</strong> start and exit.</li>
+<li><strong>No focused control:</strong> Tab, Enter or an arrow key in an empty window.</li>
+</ul>
+<p>A shortcut sound means you pressed the keys. It does not mean the action worked.</p>
+<h2>Make your own theme</h2>
+<p>First, prepare your WAV files. Then choose <strong>Create new theme</strong>.</p>
+<h3>Method 1: One by one</h3>
+<ol>
+<li>Check <strong>One by one</strong>, then choose OK.</li>
+<li>Choose a place, such as <strong>Space</strong>.</li>
+<li>Select a WAV file.</li>
+<li>Do the same for other places.</li>
+<li>Choose <strong>Import now</strong>.</li>
+<li>Type a name for your theme, then choose OK.</li>
+</ol>
+<h3>Method 2: From a zip file</h3>
+<ol>
+<li>Check <strong>From a zip file</strong>, then choose OK.</li>
+<li>Select your zip file.</li>
+<li>Use the arrow keys to hear each sound.</li>
+<li>Press Tab to go to the list of places.</li>
+<li>Press Space to check the places for that sound.</li>
+<li>Choose OK, then type a name.</li>
+</ol>
+<p>You do not need to set every place. Empty places use a symbol sound from your theme, or a sound from Default 1.</p>
+<h2>Edit your theme</h2>
+<p>Choose your theme, then choose <strong>Edit theme</strong>.</p>
+<ul>
+<li><strong>Edit current sound theme:</strong> move the sounds you already have to other places.</li>
+<li><strong>Import some more sounds:</strong> add new WAV files. Choose Done when you finish.</li>
+</ul>
+<p>You can then change the theme name.</p>
+<h2>Share your theme</h2>
+<ul>
+<li>To share one theme, use <strong>Export theme</strong>. Your friend uses <strong>Import theme from zip</strong>.</li>
+<li>To share everything, use <strong>Share add-on with all themes</strong>. Your friend installs that file.</li>
+</ul>
+<p>Only share sounds that you are allowed to share.</p>
+<h2>Sound file size</h2>
+<p>Use WAV files, 16-bit, 44.1 kHz, mono. To use an MP3, convert it to WAV first.</p>
+<ul>
+<li><strong>Typing sounds:</strong> up to 0.1 seconds, under 20 KB.</li>
+<li><strong>Other sounds:</strong> up to 0.5 seconds, under 100 KB.</li>
+<li><strong>Start and exit sounds:</strong> up to 3 seconds, under 300 KB.</li>
+</ul>
+<p>These are suggestions, not fixed limits.</p>
+<p>Large or long files can cause problems:</p>
+<ul>
+<li>A sound may play late.</li>
+<li>The next sound may cut it off.</li>
+<li>A long exit sound makes NVDA close slowly.</li>
+<li>NVDA may stop responding for a short time while you import or share a theme.</li>
+<li>A slow computer may feel slower.</li>
+</ul>
+<h2>Problems and solutions</h2>
+<ul>
+<li><strong>No sound:</strong> check that sound effects are enabled and the volume is above zero.</li>
+<li><strong>Two start sounds:</strong> in NVDA General settings, uncheck "Play sounds when starting or exiting NVDA".</li>
+<li><strong>Sounds mix together:</strong> turn off other sound add-ons.</li>
+<li><strong>Your sound does not play:</strong> check that it is a real WAV file.</li>
+</ul>
+<h2>Known limits</h2>
+<ul>
+<li>Windows may stop the exit sound when the computer shuts down.</li>
+<li>The start sound plays only after NVDA loads add-ons.</li>
+<li>Some sounds may not play while reading web pages in browse mode.</li>
+</ul>
+<h2>Feedback</h2>
+<p>To report a problem, open an issue on GitHub. Write your NVDA version, what you did and what happened.</p>
+</body></html>
